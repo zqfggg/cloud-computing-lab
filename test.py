@@ -1,1 +1,1 @@
-print("Git实验小程序"）
+print("Git实验小程序")
