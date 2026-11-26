@@ -1,5 +1,3 @@
-\# cloud-computing-lab
-
 云计算Git实验仓库
 
 姓名：张翔
@@ -14,3 +12,6 @@
 
 
 
+=======
+# cloud-computing-lab
+>>>>>>> 15defdee2e7eb836311405c3040ca44093eb9e49
